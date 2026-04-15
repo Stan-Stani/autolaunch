@@ -6,18 +6,23 @@ export function getWorkspaceConfigurationsToLaunch(
   workspaceFolder: WorkspaceFolder
 ): ConfigurationToLaunch[] {
   const configurationsToLaunch: ConfigurationToLaunch[] = []
-  const configurations = workspace.getConfiguration('launch', workspaceFolder).get('configurations')
-  if (Array.isArray(configurations)) {
-    configurations.forEach((configuration) => {
-      if (configuration.auto === true) {
-        const name: string | undefined = configuration.name
+  const launchConfig = workspace.getConfiguration('launch', workspaceFolder)
+  const configurations = launchConfig.get('configurations')
+  const compounds = launchConfig.get('compounds')
+  const collect = (entries: unknown) => {
+    if (!Array.isArray(entries)) return
+    entries.forEach((entry) => {
+      if (entry.auto === true) {
+        const name: string | undefined = entry.name
         if (typeof name !== 'string') {
-          logErrorLaunchConfigMissingName(configuration)
+          logErrorLaunchConfigMissingName(entry)
           return
         }
         configurationsToLaunch.push({ name, workspaceFolder })
       }
     })
   }
+  collect(configurations)
+  collect(compounds)
   return configurationsToLaunch
 }
