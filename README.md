@@ -1,6 +1,8 @@
-# AutoLaunch
+# AutoLaunch Plus
 
-AutoLaunch will automatically run a task defined in `tasks.json` or launch a configuration defined in `launch.json` when VS Code starts up.
+AutoLaunch Plus will automatically run a task defined in `tasks.json` or launch a configuration defined in `launch.json` (including `compounds` and `debugCompounds`) when VS Code starts up.
+
+> This is a maintained fork of [philfontaine.autolaunch](https://github.com/philfontaine/autolaunch), which has been inactive since 2023.
 
 > **Note**
 >
@@ -61,9 +63,9 @@ The behaviour of AutoLaunch can be changed globally by changing the mode in the 
 
 ## Links
 
-- [Marketplace](https://marketplace.visualstudio.com/items?itemName=philfontaine.autolaunch)
-- [Repository](https://github.com/philfontaine/autolaunch)
-- [Change Log](https://github.com/philfontaine/autolaunch/blob/master/CHANGELOG.md)
-- [Issues](https://github.com/philfontaine/autolaunch/issues)
+- [Marketplace](https://marketplace.visualstudio.com/items?itemName=stan-stani.autolaunch-plus)
+- [Repository](https://github.com/Stan-Stani/autolaunch-plus)
+- [Change Log](https://github.com/Stan-Stani/autolaunch-plus/blob/master/CHANGELOG.md)
+- [Issues](https://github.com/Stan-Stani/autolaunch-plus/issues)
 
 ---

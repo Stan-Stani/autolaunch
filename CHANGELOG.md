@@ -1,5 +1,9 @@
 # Changelog
 
+### 2.2.0 (April 15, 2026)
+
+- Added support for `debugCompounds` in launch.json
+
 ### 2.1.3 (January 10, 2023)
 
 - Update dependencies (security fixes)
