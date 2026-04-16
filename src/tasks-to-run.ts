@@ -34,6 +34,29 @@ export function getWorkspaceTasksToRun(
   return tasksToRun
 }
 
+export function getWorkspaceFileTasksToRun(availableTasks: Task[]): TaskToRun[] {
+  const tasksToRun: TaskToRun[] = []
+  const taskDefinitions = workspace.getConfiguration('tasks').inspect('tasks')?.workspaceValue
+  if (Array.isArray(taskDefinitions)) {
+    taskDefinitions.forEach((taskDefinition) => {
+      if (taskDefinition.auto === true) {
+        const name: string | undefined = taskDefinition.label || taskDefinition.taskName
+        if (typeof name !== 'string') {
+          logErrorTaskMissingLabel(taskDefinition)
+          return
+        }
+        const task = availableTasks.find(
+          (task) => task.name === name && task.scope === TaskScope.Workspace
+        )
+        if (task) {
+          tasksToRun.push({ name, task })
+        }
+      }
+    })
+  }
+  return tasksToRun
+}
+
 export async function getUserTasksToRun(
   globalPath: string,
   availableTasks: Task[]

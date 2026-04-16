@@ -1,0 +1,55 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "launch": {
+      "type": "object",
+      "properties": {
+        "configurations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "auto": {
+                "type": "boolean",
+                "description": "Whether this configuration will launch automatically when VS Code starts.",
+                "default": true
+              }
+            }
+          }
+        },
+        "compounds": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "auto": {
+                "type": "boolean",
+                "description": "Whether this compound will launch automatically when VS Code starts.",
+                "default": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "tasks": {
+      "type": "object",
+      "properties": {
+        "tasks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "auto": {
+                "type": "boolean",
+                "description": "Whether this task will run automatically when VS Code starts.",
+                "default": true
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

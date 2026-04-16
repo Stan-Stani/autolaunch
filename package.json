@@ -51,6 +51,10 @@
       {
         "fileMatch": "/.vscode/launch.json",
         "url": "./custom-launch-schema.json"
+      },
+      {
+        "fileMatch": "*.code-workspace",
+        "url": "./custom-workspace-schema.json"
       }
     ],
     "configuration": [
