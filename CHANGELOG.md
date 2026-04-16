@@ -1,5 +1,9 @@
 # Changelog
 
+### 2.3.0 (April 16, 2026)
+
+- Added support for tasks and launch configurations defined in `.code-workspace` files
+
 ### 2.2.0 (April 15, 2026)
 
 - Added support for `debugCompounds` in launch.json

@@ -2,7 +2,7 @@
   "name": "autolaunch-plus",
   "displayName": "AutoLaunch Plus",
   "description": "Automatically run tasks in tasks.json or launch/debug config in launch.json (maintained fork of philfontaine.autolaunch)",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "keywords": [
     "auto",
     "run",
